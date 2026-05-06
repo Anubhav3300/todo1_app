@@ -1,0 +1,50 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left {
+  width: 40%;
+  background: #f4f4f4;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.right {
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+textarea {
+  width: 80%;
+  height: 100px;
+  font-size: 24px;
+  padding: 10px;
+}
+
+li {
+  list-style: none;
+  padding: 10px;
+  margin: 5px 0;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+button {
+  margin-left: 5px;
+  cursor: pointer;
+}
